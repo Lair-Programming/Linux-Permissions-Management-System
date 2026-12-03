@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MIDORI – Japanese Matcha House</title>
+    <meta name="description"
+        content="MIDORI is a Japanese matcha and dessert house. A taste of Japan, in every moment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- No JavaScript is used. Mobile menu and menu filters work with CSS (checkbox / radio buttons). -->
+
+    <!-- ===== NAVIGATION ===== -->
+    <header class="nav">
+        <input type="checkbox" id="navCheck" class="sr">
+        <div class="container nav-inner">
+            <a href="#home" class="logo"><span>MIDORI</span><small>Japanese Matcha House</small></a>
+            <label for="navCheck" class="nav-toggle" aria-label="Open or close menu">☰</label>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a
+                    href="#gallery">Gallery</a><a href="#contact">Contact</a>
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="ph hero-bg img-hero" data-kanji="抹茶" role="img"
+                aria-label="Matcha latte with leaf latte art in a white cup"></div>
+            <div class="container hero-content">
+                <p class="hero-jp" lang="ja">緑 — みどり</p>
+                <h1>Discover the Art of Matcha</h1>
+                <p>Experience the peaceful beauty of Japanese matcha, handcrafted desserts, and moments worth slowing
+                    down for.</p>
+                <div class="btn-row">
+                    <a href="#menu" class="btn btn-light">Explore Our Menu</a>
+                    <a href="#story" class="btn btn-ghost">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== INTRODUCTION ===== -->
+        <section class="section" id="welcome">
+            <div class="container split">
+                <div class="ph tall img-intro" data-kanji="茶" role="img"
+                    aria-label="Iced matcha latte topped with cold foam and matcha powder on a wooden board"></div>
+                <div>
+                    <h2>Welcome to MIDORI</h2>
+                    <p>At MIDORI, we celebrate the timeless Japanese tradition of matcha. Every cup and every dessert is
+                        thoughtfully prepared to bring you a moment of calm, balance, and happiness.</p>
+                    <p>Our tea house is a small, quiet place to sit, sip, and let the day slow down.</p>
+                    <a href="#story" class="btn btn-primary">Discover Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MENU: filters use radio buttons + CSS ===== -->
+        <section class="section alt" id="menu">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Our Menu</h2>
+                    <p>Stone-ground matcha, whisked to order. Desserts made fresh each morning.</p>
+                </div>
+
+                <input type="radio" name="filter" id="f-all" class="sr" checked>
+                <input type="radio" name="filter" id="f-drink" class="sr">
+                <input type="radio" name="filter" id="f-dessert" class="sr">
+                <div class="filters" role="group" aria-label="Menu filters">
+                    <label for="f-all" class="chip">All</label>
+                    <label for="f-drink" class="chip">Matcha Drinks</label>
+                    <label for="f-dessert" class="chip">Japanese Desserts</label>
+                </div>
+
+                <div class="group group-drink">
+                    <h3 class="group-title">Matcha Drinks</h3>
+                    <div class="grid">
+                        <article class="card">
+                            <div class="ph img-ceremonial" data-kanji="茶" role="img"
+                                aria-label="Matcha latte with leaf latte art in a white cup"></div>
+                            <div class="card-body">
+                                <h4>Ceremonial Matcha Latte</h4>
+                                <p>Ceremonial-grade matcha and steamed milk, smooth and gently sweet.</p>
+                                <div class="card-foot"><span class="price">$4.50</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-iced" data-kanji="冷" role="img"
+                                aria-label="Iced matcha latte topped with cold foam and matcha powder"></div>
+                            <div class="card-body">
+                                <h4>Iced Matcha Latte</h4>
+                                <p>Cold-whisked matcha over ice and milk. Bright, clean, and refreshing.</p>
+                                <div class="card-foot"><span class="price">$4.00</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-strawberry" data-kanji="苺" role="img"
+                                aria-label="Pink berry latte topped with cream and raspberries"></div>
+                            <div class="card-body">
+                                <h4>Strawberry Matcha Latte</h4>
+                                <p>Fresh strawberry purée layered under milk and matcha.</p>
+                                <div class="card-foot"><span class="price">$5.00</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-espresso" data-kanji="濃" role="img"
+                                aria-label="Iced matcha espresso fusion with cream and coffee beans"></div>
+                            <div class="card-body">
+                                <h4>Matcha Espresso Fusion</h4>
+                                <p>A bold espresso shot meets earthy matcha for a deep, balanced cup.</p>
+                                <div class="card-foot"><span class="price">$4.75</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-usucha" data-kanji="薄" role="img"
+                                aria-label="Matcha powder in a wooden bowl with a bamboo whisk"></div>
+                            <div class="card-body">
+                                <h4>Traditional Usucha</h4>
+                                <p>Thin matcha, whisked by hand with water only. Pure and quietly sweet.</p>
+                                <div class="card-foot"><span class="price">$3.50</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-coconut" data-kanji="椰" role="img"
+                                aria-label="Matcha coconut latte topped with toasted coconut"></div>
+                            <div class="card-body">
+                                <h4>Matcha Coconut Latte</h4>
+                                <p>Creamy coconut milk with matcha. Dairy-free and lightly tropical.</p>
+                                <div class="card-foot"><span class="price">$4.75</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="group group-dessert" id="desserts">
+                    <h3 class="group-title">Japanese Desserts</h3>
+                    <div class="grid">
+                        <article class="card">
+                            <div class="ph img-mochi" data-kanji="餅" role="img"
+                                aria-label="Matcha mochi, one cut open to show the filling"></div>
+                            <div class="card-body">
+                                <h4>Matcha Mochi</h4>
+                                <p>Chewy rice cake wrapped around sweet matcha cream.</p>
+                                <div class="card-foot"><span class="price">$3.80</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-daifuku" data-kanji="福" role="img"
+                                aria-label="Strawberry daifuku, one cut open to show the strawberry"></div>
+                            <div class="card-body">
+                                <h4>Strawberry Daifuku</h4>
+                                <p>A whole strawberry and sweet red bean paste in soft mochi.</p>
+                                <div class="card-foot"><span class="price">$4.20</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-dorayaki" data-kanji="銅" role="img"
+                                aria-label="Two dorayaki pancakes filled with red bean paste and cream"></div>
+                            <div class="card-body">
+                                <h4>Dorayaki</h4>
+                                <p>Fluffy honey pancakes filled with sweet adzuki bean paste.</p>
+                                <div class="card-foot"><span class="price">$3.50</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-cheesecake" data-kanji="酪" role="img"
+                                aria-label="Layered matcha cake dusted with matcha powder"></div>
+                            <div class="card-body">
+                                <h4>Matcha Cheesecake</h4>
+                                <p>Silky baked cheesecake with a deep matcha flavor and a crisp base.</p>
+                                <div class="card-foot"><span class="price">$5.50</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-castella" data-kanji="糖" role="img"
+                                aria-label="A slice of Japanese castella sponge cake"></div>
+                            <div class="card-body">
+                                <h4>Japanese Castella Cake</h4>
+                                <p>Honey sponge cake, moist and tender, baked in the Nagasaki style.</p>
+                                <div class="card-foot"><span class="price">$4.50</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="ph img-icecream" data-kanji="氷" role="img"
+                                aria-label="Matcha ice cream sundae with cream and red beans"></div>
+                            <div class="card-body">
+                                <h4>Matcha Ice Cream</h4>
+                                <p>Rich, creamy ice cream made with ceremonial matcha.</p>
+                                <div class="card-foot"><span class="price">$4.00</span><a href="#contact"
+                                        class="btn btn-small">Order Now</a></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <p class="note">Online ordering isn't available. “Order Now” takes you to our contact details; please
+                    order in the shop.</p>
+            </div>
+        </section>
+
+        <!-- ===== OUR STORY ===== -->
+        <section class="section" id="story">
+            <div class="container split reverse">
+                <div>
+                    <h2>Rooted in Japanese Tradition</h2>
+                    <p>Matcha has been at the heart of <em>chanoyu</em>, the Japanese tea ceremony, for more than five
+                        hundred years. In a tea room, every movement is deliberate: the bowl is warmed, the powder is
+                        sifted, the whisk moves in quick, light strokes. The result is a cup made with full attention.
+                    </p>
+                    <p>We bring that care to every drink. Our matcha comes from shade-grown tea leaves, stone-milled
+                        into a fine powder with a sweet, savory depth. We pair it with fresh milk, seasonal fruit, and
+                        desserts made in small batches each morning.</p>
+                    <p>Behind it all is a simple idea: slow down, and enjoy the moment you are in. That is the MIDORI
+                        way.</p>
+                    <p class="jp" lang="ja">一期一会 <small>Ichi-go ichi-e: one time, one meeting</small></p>
+                </div>
+                <div class="ph tall img-story" data-kanji="茶道" role="img"
+                    aria-label="Matcha mochi topped with gold leaf, with cherry blossoms"></div>
+            </div>
+        </section>
+
+        <!-- ===== WHY MIDORI ===== -->
+        <section class="section forest" id="why">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Why Choose MIDORI</h2>
+                </div>
+                <div class="features">
+                    <div class="feature"><span class="icon" lang="ja">茶</span>
+                        <h4>Authentic Japanese Matcha</h4>
+                        <p>Shade-grown, stone-milled tea sourced directly from Japanese growers.</p>
+                    </div>
+                    <div class="feature"><span class="icon" lang="ja">鮮</span>
+                        <h4>Freshly Prepared Every Day</h4>
+                        <p>Whisked to order, with desserts made in small batches each morning.</p>
+                    </div>
+                    <div class="feature"><span class="icon" lang="ja">上</span>
+                        <h4>Premium Ingredients</h4>
+                        <p>Fresh fruit, real red bean, and quality milk and plant-based options.</p>
+                    </div>
+                    <div class="feature"><span class="icon" lang="ja">和</span>
+                        <h4>Peaceful Japanese Atmosphere</h4>
+                        <p>Natural wood, soft light, and quiet corners made for lingering.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GALLERY ===== -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Gallery</h2>
+                    <p>A look inside the tea house.</p>
+                </div>
+                <div class="gallery">
+                    <figure class="ph g1 img-g1" data-kanji="点前" role="img"
+                        aria-label="Traditional Japanese matcha preparation">
+                        <figcaption>Traditional preparation</figcaption>
+                    </figure>
+                    <figure class="ph g2 img-g2" data-kanji="拉" role="img" aria-label="Matcha latte art">
+                        <figcaption>Latte art</figcaption>
+                    </figure>
+                    <figure class="ph g3 img-g3" data-kanji="菓子" role="img"
+                        aria-label="Matcha mochi on a wooden plate with cherry blossoms">
+                        <figcaption>Wagashi and sweets</figcaption>
+                    </figure>
+                    <figure class="ph g4 img-g4" data-kanji="筅" role="img" aria-label="Matcha powder and bamboo whisk">
+                        <figcaption>Powder and chasen</figcaption>
+                    </figure>
+                    <figure class="ph g5 img-g5" data-kanji="器" role="img"
+                        aria-label="Handmade ceramic cups with blue flower pattern">
+                        <figcaption>Handmade cups</figcaption>
+                    </figure>
+                    <figure class="ph g6 img-g6" data-kanji="間" role="img"
+                        aria-label="Tea house shelves with teapots and glass jars of tea">
+                        <figcaption>The tea house</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== REVIEWS ===== -->
+        <section class="section alt" id="reviews">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Kind Words</h2>
+                    <p>Sample testimonials for demonstration.</p>
+                </div>
+                <div class="grid">
+                    <blockquote class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>The best matcha latte I've had outside Kyoto. Smooth, never bitter, and the shop feels so
+                            calm.</p><cite>Emily Tanaka</cite>
+                    </blockquote>
+                    <blockquote class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>The strawberry daifuku is perfect. I stop by every Saturday morning for a usucha and a quiet
+                            hour.</p><cite>Daniel Moore</cite>
+                    </blockquote>
+                    <blockquote class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>Beautiful space, friendly staff, and a matcha cheesecake worth traveling for. Highly
+                            recommended.</p><cite>Sophea Chan</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Visit MIDORI</h2>
+                    <p>All contact details below are sample information.</p>
+                </div>
+                <div class="split top">
+                    <div class="info">
+                        <p><strong>Address</strong><br>12 Sakura Lane, Sample City 00000 <em>(sample address)</em></p>
+                        <p><strong>Opening hours</strong><br>Mon–Fri 8:00–19:00<br>Sat–Sun 9:00–20:00</p>
+                        <p><strong>Phone</strong><br>+1 (555) 010-0123 <em>(sample)</em></p>
+                        <p><strong>Email</strong><br>hello@midori-example.com <em>(sample)</em></p>
+                        <div class="social"><a href="#contact">Instagram</a><a href="#contact">Facebook</a><a
+                                href="#contact">TikTok</a></div>
+                    </div>
+                    <!-- Browser-only validation (required / minlength / type=email). Nothing is sent to a server. -->
+                    <form action="#contact" method="get">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" required minlength="2" autocomplete="name">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required autocomplete="email">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p class="note">Demo form: the browser checks your entries, but no message is sent or stored.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container foot-grid">
+            <div><a href="#home" class="logo"><span>MIDORI</span><small>Japanese Matcha House</small></a>
+                <p>A Taste of Japan, in Every Moment.</p>
+            </div>
+            <div>
+                <h4>Explore</h4><a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a
+                    href="#gallery">Gallery</a><a href="#contact">Contact</a>
+            </div>
+            <div>
+                <h4>Opening Hours</h4>
+                <p>Mon–Fri 8:00–19:00</p>
+                <p>Sat–Sun 9:00–20:00</p>
+            </div>
+            <div>
+                <h4>Follow</h4>
+                <div class="social"><a href="#contact">Instagram</a><a href="#contact">Facebook</a><a
+                        href="#contact">TikTok</a></div>
+            </div>
+        </div>
+        <p class="copy">&copy; 2026 MIDORI Japanese Matcha House. All rights reserved.</p>
+    </footer>
+
+    <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+</body>
+
+</html>
